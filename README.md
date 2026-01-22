@@ -11,7 +11,6 @@ The app includes:
 - AppBar similar to WhatsApp
 - Tabs (All / People / Groups)
 - Simple chat list UI
-- Default avatar for users
 - Clean and minimal layout
 
 ---
@@ -34,10 +33,39 @@ The app includes:
 ## 🧩 Features
 - Custom AppBar with actions
 - TabBar (UI only)
-- Chat items built manually (no `ListTile`)
 - Default avatar using `CircleAvatar`
 - Simple and readable code structure
 
 ---
 
 ## 📂 Project Structure
+
+lib/
+
+├── main.dart
+
+└── screens
+
+  L_home_screen.dart
+
+
+---
+📌 Notes
+
+- This project is intended for learning and UI practice
+- Tabs are for layout only (no navigation logic)
+- Easily extendable for real chat functionality later
+
+👨‍💻 Author
+
+CS-Abdulaziz
+
+---
+# The output with a phone as frame is
+
+<img width="800" height="750" alt="image" src="https://github.com/user-attachments/assets/f4561d9d-90b7-4683-a32c-9f9bc6990e47" />
+
+# The output using chrome is
+
+<img width="380" height="422" alt="image" src="https://github.com/user-attachments/assets/4939b989-3ecc-4f5f-84d0-09794453329f" />
+
