@@ -47,32 +47,32 @@ class HomeScreen extends StatelessWidget {
               ),
 
               chatItem(
-                name: 'Mohammed Alawashez',
-                message: 'Do your homework 😡😡😡',
+                name: 'Flutter Camp',
+                message: 'Alawashez: The homework file is available on discord',
                 time: 'Today',
               ),
 
               chatItem(
-                name: 'Ali',
+                name: 'Ahmed',
                 message: 'Hello azoz 🖐️',
                 time: 'Yesterday',
               ),
 
               chatItem(
-                name: 'UI UX Internship',
+                name: 'Software Engineering - General',
                 message: 'Anyone has any idea?',
                 time: '01/21/26',
               ),
 
               chatItem(
-                name: 'Database principles section 173',
-                message: 'Did the doctor come today',
+                name: 'Database principles - section 173',
+                message: 'Did the doctor come today?',
                 time: '01/21/26',
               ),
 
               chatItem(
                 name: 'KAUST Academy AI group',
-                message:'Ahmed left...',
+                message:'Ali has left the group...',
                 time: '01/19/26',
               ),
             ],
